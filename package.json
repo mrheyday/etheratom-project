@@ -38,7 +38,7 @@
   "dependencies": {
     "atom-message-panel": "^1.2.7",
     "atom-package-deps": "^5.0.0",
-    "axios": "^0.18.0",
+    "axios": "^1.13.5",
     "blob": "0.0.5",
     "create-react-class": "^15.6.2",
     "eslint-import-resolver-node": "^0.3.2",
